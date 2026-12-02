@@ -1,0 +1,16 @@
+# Ignore large raw/processed data and SQLite DB
+data/
+*.db
+*.sqlite
+*.csv
+
+# Ignore Python & Jupyter cache
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+
+# Ignore OS clutter
+.DS_Store
+Thumbs.db
